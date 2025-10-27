@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeCraftFlix</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark px-4">
+  <a class="navbar-brand" href="#"><strong>CodeCraftFlix</strong></a>
+  <form class="d-flex ms-auto" role="search">
+    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+    <button class="btn btn-outline-light" type="submit"><i class="bi bi-search"></i></button>
+  </form>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <h1 class="display-5 fw-bold">Unlimited Movies, TV Shows and More</h1>
+    <p class="lead">Watch anywhere. Cancel anytime.</p>
+    <a href="login.html" class="btn btn-danger btn-lg mt-3"><i class="bi bi-box-arrow-in-right"></i> Login to Watch</a>
+  </div>
+</section>
+
+<!-- Movie Categories -->
+<div class="container mt-5">
+  <div class="d-flex justify-content-between align-items-center mb-3">
+    <h4>Top Picks</h4>
+    <select class="form-select w-auto">
+      <option selected>All Genres</option>
+      <option>Action</option>
+      <option>Drama</option>
+      <option>Comedy</option>
+    </select>
+  </div>
+  <div class="movie-grid">
+    <div class="movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"><img src="./FB_IMG_17474053423089613.jpg" alt="Movie"></div>
+    <div class="movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"><img src="./FB_IMG_17473993736568336.jpg" alt="Movie"></div>
+    <div class="movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"><img src="./FB_IMG_17473993639606816.jpg" alt="Movie"></div>
+    <div class="movie-card" data-bs-toggle="modal" data-bs-target="#movieModal"><img src="./FB_IMG_17473993550463176.jpg" alt="Movie"></div>
+  </div>
+</div>
+
+<!-- Movie Modal -->
+<div class="modal fade" id="movieModal" tabindex="-1" aria-labelledby="movieModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-lg">
+    <div class="modal-content bg-dark text-white">
+      <div class="modal-header">
+        <h5 class="modal-title" id="movieModalLabel">Movie Title</h5>
+        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <video controls class="w-100 mb-3">
+          <source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <p><strong>Description:</strong> This is a demo movie description. Enjoy streaming this content with top quality and comfort.</p>
+        <p><strong>Genre:</strong> Action | Duration: 1h 30m</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer>
+  <p>CodeCraftFlix &copy; 2025</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

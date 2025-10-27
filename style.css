@@ -1,0 +1,41 @@
+body {
+      background-color: #141414;
+      color: #fff;
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .navbar {
+      background-color: #000;
+    }
+    .hero {
+      background: url('./FB_IMG_17473833089282037.jpg') no-repeat center center/cover;
+      height: 80vh;
+      display: flex;
+      align-items: center;
+      padding-left: 4rem;
+    }
+    .hero-content {
+      max-width: 600px;
+      background: rgba(0, 0, 0, 0.5);
+      padding: 2rem;
+      border-radius: 8px;
+    }
+    .movie-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+      gap: 1rem;
+    }
+    .movie-card img {
+      width: 100%;
+      border-radius: 6px;
+      transition: transform 0.3s;
+      cursor: pointer;
+    }
+    .movie-card img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background-color: #000;
+      padding: 2rem;
+      text-align: center;
+      color: #888;
+    }
